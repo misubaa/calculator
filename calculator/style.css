@@ -1,0 +1,34 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f1f5f5;
+}
+
+.calculator {
+    background: rgb(168, 200, 219);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgb(127, 160, 203);
+}
+
+#display {
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    font-size: 24px;
+    text-align: right;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 60px);
+    gap: 10px;
+}
+
+button {
+    height: 50px;
+    font-size: 20px;
+    cursor: pointer;
+}
